@@ -7,9 +7,9 @@ distributed as release assets and is intentionally not committed to Git.
 ## Latest successful publication
 
 <!-- publication-status:start -->
-- Last successful publication: **2027-01-01 15:41:04 UTC**
-- Stations: **7,694**
-- Direct connections: **250,913**
+- Last successful publication: **2027-01-02 14:19:51 UTC**
+- Stations: **7,698**
+- Direct connections: **253,585**
 - [Download the latest databases](https://github.com/sparpreis-guru/sparpreis.guru-direct-connections-data/releases/tag/direct-connections-data)
 <!-- publication-status:end -->
 
